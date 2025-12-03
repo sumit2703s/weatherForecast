@@ -1,13 +1,13 @@
 {
-     "mcpServers": {
-       "weather": {
-         "command": "uv",
-         "args": [
-           "--directory",
-           "C:\\Users\\HP\\Desktop\\Sumit\\weather",
-           "run",
-           "weather.py"
-         ]
-       }
-     }
-   }
+  "mcpServers": {
+    "weather": {
+      "command": "uv(Absolute path of uv)",
+      "args": [
+        "--directory",
+        "/ABSOLUTE/PATH/TO/PARENT/FOLDER/weather",
+        "run",
+        "weather.py"
+      ]
+    }
+  }
+}
